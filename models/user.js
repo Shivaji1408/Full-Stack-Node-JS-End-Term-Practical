@@ -1,6 +1,4 @@
-const { default: string } = require("figlet/fonts/babyface-lame");
 const mongoose = require("mongoose");
-const passportLocalMongoose = require("passport-local-mongoose").default;
  
 
 const userSchema = new mongoose.Schema({
